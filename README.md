@@ -120,7 +120,6 @@ The test suite verifies message classification, restart recovery, standby failov
 
 - [Automation runbook](docs/AUTOMATION_RUNBOOK.md)
 - [Disaster-recovery test plan](docs/DR_TEST_PLAN.md)
-- [Interview demonstration guide](docs/INTERVIEW_DEMO.md)
 
 ## Next mainframe-learning step
 
